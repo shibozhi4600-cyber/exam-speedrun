@@ -1,8 +1,8 @@
 # Mathematical Statistics (Demo) Exam Prep Handbook
 
-> **Note:** This is a **sanitized, synthetic mini-demo** illustrating how `exam-prep-tutor` structures scope evidence, homework errata audits, zero-prerequisite prose, embedded SVG visuals, spoiler-free quizzes, stateful grading, anti-masking variations, and a 1-page pre-exam cheat sheet.
+> **Note:** This is a **synthetic sample handbook** showing how `exam-prep-tutor` lays out exam scope, answer-key corrections, chapter explanations, SVG diagrams, quizzes, mistake tracking, follow-up retests, and a 1-page review sheet.
 
-> **Resume Position:** [C1 Foundations](#study-c1) `[x]` complete; currently working on **[C2 Maximum Likelihood Estimation](#study-c2)** (`2 / 3` graded). Next task: submit pending anti-masking variation **`C2-V2`** and ungraded item **`C2-Q3`**.
+> **Resume Position:** [C1 Foundations](#study-c1) `[x]` complete; currently working on **[C2 Maximum Likelihood Estimation](#study-c2)** (`2 / 3` graded). Next task: submit pending follow-up variation **`C2-V2`** and ungraded item **`C2-Q3`**.
 >
 > **Authoring Progress:** Scope audit, Roadmap, C2 complete demo chapter, Appendix grading log, and One-Page Cheat Sheet generated.
 >
@@ -73,7 +73,7 @@ Suppose you observe four independent measurements $x_1 = 1.2, x_2 = 2.5, x_3 = 0
 
 Why do we usually maximize $\ell(\theta) = \ln L(\theta)$ instead of $L(\theta)$ directly? Because $\ln(\cdot)$ is **strictly increasing**, so $\ln L(\theta)$ achieves its maximum at the exact same $\theta$, while turning messy products $\prod$ into easy sums $\sum$.
 
-However, **taking a derivative $\ell'(\theta) = 0$ only finds smooth interior peaks**! Whenever the distribution's nonzero range (its **support**, i.e., the set of $x$ where $f(x;\theta) > 0$) depends on $\theta$, $L(\theta)$ hits a **vertical cliff** where $L(\theta)$ jumps to $0$, and its maximum sits right on the boundary edge:
+However, **taking a derivative $\ell'(\theta) = 0$ only finds smooth interior peaks**! Whenever the distribution's nonzero range (its **support**, i.e., the set of $x$ where $f(x;\theta) > 0$) depends on $\theta$, $L(\theta)$ drops to $0$ abruptly outside the valid range, so its maximum sits right on the boundary:
 
 ![MLE Interior Stationary Point vs Boundary Extrema](./assets/probability-demo/mle-interior-vs-boundary.svg)
 
@@ -96,7 +96,7 @@ However, **taking a derivative $\ell'(\theta) = 0$ only finds smooth interior pe
 
 ## 2.4 Common Trap: Right vs. Wrong Contrast
 
-- **WRONG (blind calculus):** Differentiating $\ln(\theta^{-n}) = -n\ln\theta \implies -n/\theta = 0 \implies$ "no solution / $\theta \to \infty$." *Why it fails:* it ignores the hard cliff at $\theta = \max(x_i)$ and forgets that a monotone function on $[\max x_i, \infty)$ peaks at its endpoint, where the derivative is nonzero.
+- **WRONG (blind calculus):** Differentiating $\ln(\theta^{-n}) = -n\ln\theta \implies -n/\theta = 0 \implies$ "no solution / $\theta \to \infty$." *Why it fails:* it ignores the boundary at $\theta = \max(x_i)$ and forgets that a decreasing function on $[\max x_i, \infty)$ reaches its maximum at the left endpoint, where the derivative is nonzero.
 - **RIGHT (domain-first reasoning):** State $\theta \ge \max(x_i)$, observe $\frac{d}{d\theta}(\theta^{-n}) = -n\theta^{-n-1} < 0$ everywhere on the valid domain, and conclude $\hat{\theta}_{\text{ML}} = \max(X_i)$.
 
 <a id="study-c2-quiz"></a>
@@ -117,21 +117,21 @@ However, **taking a derivative $\ell'(\theta) = 0$ only finds smooth interior pe
 | Item ID | First Attempt / Max | Error Cause, Uncertainty & Prevention Cue | Retries & Independent Verification | Next Review |
 | :--- | :---: | :--- | :--- | :--- |
 | C2-Q1 | 6 / 6 | Mastered (correctly checked $\ell''(\hat{\lambda}) = -n/\hat{\lambda}^2 < 0$). | Cleared on first attempt | After C3 |
-| C2-Q2 | 0 / 6 | **Boundary trap:** Set $\frac{d}{d\theta}\ell(\theta) = n = 0$ and stopped. Forgot that $x_i \ge \theta\ \forall i \iff \theta \le \min(x_i)$, and $L(\theta) = e^{n\theta - \sum x_i}$ is strictly *increasing* in $\theta$, peaking at the right edge $\min(X_i)$. **2s check:** $\hat{\theta}$ cannot exceed the smallest observation! | **Pending (`C2-V2`)** — fresh anti-masking variation below | Pending clearance |
+| C2-Q2 | 0 / 6 | **Boundary trap:** Set $\frac{d}{d\theta}\ell(\theta) = n = 0$ and stopped. Forgot that $x_i \ge \theta\ \forall i \iff \theta \le \min(x_i)$, and $L(\theta) = e^{n\theta - \sum x_i}$ is strictly *increasing* in $\theta$, peaking at the right edge $\min(X_i)$. **Quick check:** $\hat{\theta}$ cannot exceed the smallest observation! | **Pending (`C2-V2`)** — fresh follow-up problem below | Pending clearance |
 | C2-Q3 | Pending | Not yet submitted. | — | — |
 
 **Pending Verification Variations:**
-- **`C2-V2` (linked to `C2-Q2`, 6 marks — anti-masking paired contrast):**
+- **`C2-V2` (linked to `C2-Q2`, 6 marks — paired contrast retest):**
   Consider two distributions observed on the *same* sample $\{3, 5, 8\}$:
   (a) $f_1(x;\theta) = \frac{2x}{\theta^2}$ for $0 < x \le \theta$;
   (b) $f_2(x;\theta) = 2e^{-2(x-\theta)}$ for $x \ge \theta$.
-  For each model, state the valid nonzero domain of $\theta$, determine whether $L(\theta)$ increases or decreases on that domain, find $\hat{\theta}_{\text{ML}}$ symbolically and numerically, and show why swapping $\max$ and $\min$ fails the 2-second domain check. *(Show full steps; solution withheld until attempted.)*
+  For each model, state the valid nonzero domain of $\theta$, determine whether $L(\theta)$ increases or decreases on that domain, find $\hat{\theta}_{\text{ML}}$ symbolically and numerically, and show why swapping $\max$ and $\min$ violates the sample bounds. *(Show full steps; solution withheld until attempted.)*
 
-### One-Page Pre-Exam Cheat Sheet (Last-12h / 10-Min Scan)
+### One-Page Pre-Exam Review Sheet (10-Min Final Scan)
 
-- **High-Frequency Formulas & Fragile Conventions:**
+- **High-Frequency Formulas & Conventions:**
   - **MLE First Check:** Support depends on $\theta$? **No** -> $\ell'(\theta)=0$; **Yes** -> lock domain ($\theta \ge \max X_i$ or $\theta \le \min X_i$) + check monotonicity.
   - **Variance notation:** Unbiased $S^2$ divides by $n-1$; Normal MLE variance $B_2$ divides by $n$.
-- **Personal Redline Checklist & 2-Second Sanity Checks:**
-  - Never differentiate $L(\theta)$ blindly when the indicator bounds contain $\theta$ (`C2-Q2` redline!).
-  - After computing any boundary MLE, test it against the concrete sample: $U(0,\theta)$ must satisfy $\hat{\theta} \ge \max x_i$; shifted $x \ge \theta$ must satisfy $\hat{\theta} \le \min x_i$.
+- **Personal Mistake Checklist:**
+  - Never differentiate $L(\theta)$ blindly when the support bounds contain $\theta$ (`C2-Q2`).
+  - After computing any boundary MLE, plug in the sample numbers to verify: $U(0,\theta)$ must satisfy $\hat{\theta} \ge \max x_i$; shifted $x \ge \theta$ must satisfy $\hat{\theta} \le \min x_i$.

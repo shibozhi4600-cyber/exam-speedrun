@@ -12,72 +12,72 @@
   </defs>
 
   <rect x="2" y="2" width="876" height="366" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="440" y="31" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Exam Prep Tutor: 4-Stage Evidence-First Closed Loop</text>
-  <text x="440" y="50" text-anchor="middle" font-size="11.5" fill="#64748b">Progressive-disclosure skill architecture backed by a single persistent Markdown handbook</text>
+  <text x="440" y="31" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">How Exam Prep Tutor Works (4 Steps)</text>
+  <text x="440" y="50" text-anchor="middle" font-size="11.5" fill="#64748b">Rules load on demand from references/ while all study progress stays in one Markdown file</text>
 
-  <!-- Feedback patch arc (cleanly separated from subtitle) -->
+  <!-- Feedback patch arc -->
   <path d="M 550 92 C 550 68, 334 68, 334 89" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#wf-arrow-emerald)"/>
-  <rect x="372" y="61" width="140" height="18" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
-  <text x="442" y="73.5" text-anchor="middle" font-size="10" font-weight="600" fill="#047857">Patch handbook gaps live</text>
+  <rect x="358" y="61" width="168" height="18" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="442" y="73.5" text-anchor="middle" font-size="10" font-weight="600" fill="#047857">Fix unclear notes as questions arise</text>
 
-  <!-- Stage 1 -->
+  <!-- Step 1 -->
   <rect x="22" y="94" width="192" height="156" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
-  <rect x="34" y="106" width="66" height="20" rx="10" fill="#2563eb"/>
-  <text x="67" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STAGE 1</text>
-  <text x="34" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Scope &amp; Key Audit</text>
+  <rect x="34" y="106" width="58" height="20" rx="10" fill="#2563eb"/>
+  <text x="63" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STEP 1</text>
+  <text x="34" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Check Exam Scope</text>
   <text x="34" y="167" font-size="11" fill="#334155">• Past papers + syllabus</text>
-  <text x="34" y="184" font-size="11" fill="#334155">• Upfront homework audit</text>
+  <text x="34" y="184" font-size="11" fill="#334155">• Review homework sets</text>
   <text x="34" y="201" font-size="11" fill="#334155">• Required / Excluded /</text>
-  <text x="42" y="216" font-size="11" fill="#334155">Unconfirmed + citations</text>
-  <text x="34" y="236" font-size="10.5" font-weight="600" fill="#1d4ed8">Log verified key errata</text>
+  <text x="42" y="216" font-size="11" fill="#334155">Unconfirmed + sources</text>
+  <text x="34" y="236" font-size="10.5" font-weight="600" fill="#1d4ed8">Catch answer-key errors</text>
 
   <line x1="214" y1="172" x2="236" y2="172" stroke="#2563eb" stroke-width="2" marker-end="url(#wf-arrow)"/>
 
-  <!-- Stage 2 -->
+  <!-- Step 2 -->
   <rect x="238" y="94" width="192" height="156" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
-  <rect x="250" y="106" width="66" height="20" rx="10" fill="#7c3aed"/>
-  <text x="283" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STAGE 2</text>
-  <text x="250" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Zero-Prereq Textbook</text>
-  <text x="250" y="167" font-size="11" fill="#334155">• Core derivations (2–5 step)</text>
-  <text x="250" y="184" font-size="11" fill="#334155">• Symbol disambiguation</text>
-  <text x="250" y="201" font-size="11" fill="#334155">• Static SVG (zero ASCII)</text>
-  <text x="250" y="218" font-size="11" fill="#334155">• Spoiler-free chapter quiz</text>
-  <text x="250" y="236" font-size="10.5" font-weight="600" fill="#6d28d9">5-point beginner QA audit</text>
+  <rect x="250" y="106" width="58" height="20" rx="10" fill="#7c3aed"/>
+  <text x="279" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STEP 2</text>
+  <text x="250" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Write Study Chapters</text>
+  <text x="250" y="167" font-size="11" fill="#334155">• Plain 2–5 step derivations</text>
+  <text x="250" y="184" font-size="11" fill="#334155">• Compare confusing terms</text>
+  <text x="250" y="201" font-size="11" fill="#334155">• Clean SVGs (no ASCII)</text>
+  <text x="250" y="218" font-size="11" fill="#334155">• End-of-chapter quiz</text>
+  <text x="250" y="236" font-size="10.5" font-weight="600" fill="#6d28d9">Self-check before delivery</text>
 
   <line x1="430" y1="172" x2="452" y2="172" stroke="#2563eb" stroke-width="2" marker-end="url(#wf-arrow)"/>
 
-  <!-- Stage 3 -->
+  <!-- Step 3 -->
   <rect x="454" y="94" width="192" height="156" rx="10" fill="#fef2f2" stroke="#e11d48" stroke-width="1.6"/>
-  <rect x="466" y="106" width="66" height="20" rx="10" fill="#e11d48"/>
-  <text x="499" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STAGE 3</text>
-  <text x="466" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Grade &amp; Mastery Gate</text>
+  <rect x="466" y="106" width="58" height="20" rx="10" fill="#e11d48"/>
+  <text x="495" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STEP 3</text>
+  <text x="466" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Grade &amp; Retest</text>
   <text x="466" y="167" font-size="11" fill="#334155">• Text or photo batches</text>
-  <text x="466" y="184" font-size="11" fill="#334155">• 3-part error walkthrough</text>
-  <text x="466" y="201" font-size="11" fill="#334155">• Anti-masking variations</text>
-  <text x="466" y="218" font-size="11" fill="#334155">• First try vs retest split</text>
-  <text x="466" y="236" font-size="10.5" font-weight="600" fill="#be123c">[x] requires ≥80% + clear</text>
+  <text x="466" y="184" font-size="11" fill="#334155">• Step-by-step corrections</text>
+  <text x="466" y="201" font-size="11" fill="#334155">• Fresh variation retests</text>
+  <text x="466" y="218" font-size="11" fill="#334155">• First try vs retry split</text>
+  <text x="466" y="236" font-size="10.5" font-weight="600" fill="#be123c">Pass at ≥80% + retests</text>
 
   <line x1="646" y1="172" x2="668" y2="172" stroke="#2563eb" stroke-width="2" marker-end="url(#wf-arrow)"/>
 
-  <!-- Stage 4 -->
+  <!-- Step 4 -->
   <rect x="670" y="94" width="188" height="156" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
-  <rect x="682" y="106" width="66" height="20" rx="10" fill="#059669"/>
-  <text x="715" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STAGE 4</text>
+  <rect x="682" y="106" width="58" height="20" rx="10" fill="#059669"/>
+  <text x="711" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">STEP 4</text>
   <text x="682" y="146" font-size="13.5" font-weight="700" fill="#0f172a">Review &amp; Mocks</text>
-  <text x="682" y="167" font-size="11" fill="#334155">• Spaced retrieval checks</text>
+  <text x="682" y="167" font-size="11" fill="#334155">• Quick review checks</text>
   <text x="682" y="184" font-size="11" fill="#334155">• Paper 1: 80% core +</text>
-  <text x="690" y="199" font-size="11" fill="#334155">20% mistake variations</text>
-  <text x="682" y="218" font-size="11" fill="#334155">• Optional Paper 2+ stretch</text>
-  <text x="682" y="236" font-size="10.5" font-weight="600" fill="#047857">1-page last-12h cheat sheet</text>
+  <text x="690" y="199" font-size="11" fill="#334155">20% past mistake types</text>
+  <text x="682" y="218" font-size="11" fill="#334155">• Optional Paper 2+ extras</text>
+  <text x="682" y="236" font-size="10.5" font-weight="600" fill="#047857">1-page final review sheet</text>
 
-  <!-- Vertical connectors to Stateful Bar -->
+  <!-- Vertical connectors -->
   <line x1="118" y1="250" x2="118" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-arrow-slate)"/>
   <line x1="334" y1="250" x2="334" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-arrow-slate)"/>
   <line x1="550" y1="250" x2="550" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-arrow-slate)"/>
   <line x1="764" y1="250" x2="764" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-arrow-slate)"/>
 
-  <!-- Single Persistent Markdown Handbook Bar -->
+  <!-- Single Markdown Handbook Bar -->
   <rect x="22" y="285" width="836" height="66" rx="10" fill="#0f172a"/>
-  <text x="440" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Single Persistent Source of Truth: &lt;Course&gt;-Exam-Prep-Handbook.md + ./assets/</text>
-  <text x="440" y="334" text-anchor="middle" font-size="11.2" fill="#cbd5e1">Resume Position  ·  Evidence Scope Table  ·  Mermaid Roadmap  ·  Chapters &amp; SVGs  ·  Appendix Mistake Log  ·  1-Page Cheat Sheet</text>
+  <text x="440" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Everything Saved in One File: &lt;Course&gt;-Exam-Prep-Handbook.md + ./assets/</text>
+  <text x="440" y="334" text-anchor="middle" font-size="11.2" fill="#cbd5e1">Resume Position  ·  Exam Scope Table  ·  Roadmap  ·  Chapters &amp; SVGs  ·  Mistake Log  ·  1-Page Review Sheet</text>
 </svg>

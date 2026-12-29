@@ -31,7 +31,7 @@
 
   <!-- Middle: Case B1 Decreasing Left Boundary -->
   <rect x="262" y="42" width="236" height="260" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
-  <text x="380" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">Case B1: Left-Boundary Cliff</text>
+  <text x="380" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">Case B1: Left-Boundary Maximum</text>
   <text x="380" y="78" text-anchor="middle" font-size="10.2" fill="#7f1d1d">0 &lt; x ≤ θ  ⇒  nonzero only if θ ≥ max(Xᵢ)</text>
 
   <line x1="280" y1="214" x2="478" y2="214" stroke="#475569" stroke-width="1.4" marker-end="url(#ax-mle)"/>
@@ -59,7 +59,7 @@
 
   <!-- Right: Case B2 Increasing Right Boundary -->
   <rect x="512" y="42" width="232" height="260" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
-  <text x="628" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">Case B2: Right-Boundary Cliff</text>
+  <text x="628" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">Case B2: Right-Boundary Maximum</text>
   <text x="628" y="78" text-anchor="middle" font-size="10.2" fill="#047857">x ≥ θ  ⇒  nonzero only if θ ≤ min(Xᵢ)</text>
 
   <line x1="530" y1="214" x2="726" y2="214" stroke="#475569" stroke-width="1.4" marker-end="url(#ax-mle)"/>

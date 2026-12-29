@@ -6,7 +6,7 @@
   </defs>
 
   <rect x="2" y="2" width="676" height="276" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="20" y="28" font-size="14.5" font-weight="700" fill="#0f172a">Newton's Rings Geometric Bridge: Deriving r² ≈ 2Re from First Principles</text>
+  <text x="20" y="28" font-size="14.5" font-weight="700" fill="#0f172a">Newton's Rings: Deriving r² ≈ 2Re Directly from Geometry</text>
 
   <!-- Sphere dashed arc -->
   <path d="M 52 140 A 156 156 0 0 0 338 140" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
