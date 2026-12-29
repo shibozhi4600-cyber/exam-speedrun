@@ -1,0 +1,11 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Local private study materials (keep personal exams/handbooks out of git)
+*.pdf
+local-notes/

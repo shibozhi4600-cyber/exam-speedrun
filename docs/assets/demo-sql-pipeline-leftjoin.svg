@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" width="880" height="415" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="ar-sql" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="411" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="440" y="30" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">SQL True Execution Pipeline &amp; the LEFT OUTER JOIN Zero-Count Trap</text>
+
+  <!-- Section 1 -->
+  <text x="26" y="58" font-size="13" font-weight="700" fill="#0f172a">1. Actual Clause Execution Order (Not Written Order — This Is Why WHERE Rejects COUNT)</text>
+
+  <rect x="24" y="70" width="124" height="84" rx="8" fill="#f8fafc" stroke="#3b82f6" stroke-width="1.6"/>
+  <circle cx="42" cy="88" r="10" fill="#2563eb"/><text x="42" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="58" y="92" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#1d4ed8">FROM</text>
+  <text x="34" y="114" font-size="11" fill="#334155">Join base tables</text>
+  <text x="34" y="131" font-size="11" fill="#334155">into working set</text>
+  <line x1="148" y1="112" x2="164" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ar-sql)"/>
+
+  <rect x="166" y="70" width="124" height="84" rx="8" fill="#f8fafc" stroke="#3b82f6" stroke-width="1.6"/>
+  <circle cx="184" cy="88" r="10" fill="#2563eb"/><text x="184" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  <text x="200" y="92" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#1d4ed8">WHERE</text>
+  <text x="176" y="114" font-size="11" fill="#334155">Filter single rows</text>
+  <text x="176" y="132" font-size="10.8" font-weight="700" fill="#dc2626">No aggregates!</text>
+  <line x1="290" y1="112" x2="306" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ar-sql)"/>
+
+  <rect x="308" y="70" width="126" height="84" rx="8" fill="#f8fafc" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="326" cy="88" r="10" fill="#059669"/><text x="326" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  <text x="340" y="92" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#059669">GROUP BY</text>
+  <text x="318" y="114" font-size="11" fill="#334155">Partition rows</text>
+  <text x="318" y="131" font-size="11" fill="#334155">into buckets</text>
+  <line x1="434" y1="112" x2="450" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ar-sql)"/>
+
+  <rect x="452" y="70" width="124" height="84" rx="8" fill="#f8fafc" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="470" cy="88" r="10" fill="#059669"/><text x="470" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  <text x="486" y="92" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#059669">HAVING</text>
+  <text x="462" y="114" font-size="11" fill="#334155">Filter per bucket</text>
+  <text x="462" y="132" font-size="10.8" font-weight="700" fill="#059669">COUNT / AVG OK</text>
+  <line x1="576" y1="112" x2="592" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ar-sql)"/>
+
+  <rect x="594" y="70" width="124" height="84" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.6"/>
+  <circle cx="612" cy="88" r="10" fill="#7c3aed"/><text x="612" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">5</text>
+  <text x="628" y="92" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#7c3aed">SELECT</text>
+  <text x="604" y="114" font-size="11" fill="#334155">Project columns,</text>
+  <text x="604" y="131" font-size="11" fill="#334155">aliases, DISTINCT</text>
+  <line x1="718" y1="112" x2="734" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ar-sql)"/>
+
+  <rect x="736" y="70" width="120" height="84" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.6"/>
+  <circle cx="754" cy="88" r="10" fill="#7c3aed"/><text x="754" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">6</text>
+  <text x="768" y="92" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#7c3aed">ORDER BY</text>
+  <text x="746" y="114" font-size="11" fill="#334155">Sort final output</text>
+  <text x="746" y="131" font-size="11" fill="#334155">ASC / DESC</text>
+
+  <!-- Section 2 -->
+  <text x="26" y="186" font-size="13" font-weight="700" fill="#0f172a">2. Classic Exam Trap: Count Loans per Book (Including Unborrowed Book B2 = 0)</text>
+
+  <rect x="24" y="200" width="424" height="196" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="38" y="222" font-size="11.5" font-weight="700" fill="#0f172a">Intermediate rows after: books LEFT OUTER JOIN loans</text>
+  <rect x="38" y="234" width="396" height="24" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="54" y="250" font-size="11" font-weight="700" fill="#0f172a">book_id</text>
+  <text x="132" y="250" font-size="11" font-weight="700" fill="#0f172a">title</text>
+  <text x="228" y="250" font-size="11" font-weight="700" fill="#0f172a">card_id (R)</text>
+  <text x="326" y="250" font-size="11" font-weight="700" fill="#0f172a">loan_date (R)</text>
+
+  <rect x="38" y="258" width="396" height="24" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="274" font-size="11" fill="#334155">B1</text>
+  <text x="132" y="274" font-size="11" fill="#334155">Algorithms</text>
+  <text x="248" y="274" font-size="11" fill="#334155">U1</text>
+  <text x="332" y="274" font-size="11" fill="#334155">2026-01-10</text>
+
+  <rect x="38" y="282" width="396" height="24" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="298" font-size="11" fill="#334155">B1</text>
+  <text x="132" y="298" font-size="11" fill="#334155">Algorithms</text>
+  <text x="248" y="298" font-size="11" fill="#334155">U2</text>
+  <text x="332" y="298" font-size="11" fill="#334155">2026-02-04</text>
+
+  <rect x="38" y="306" width="396" height="26" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="64" y="323" font-size="11" font-weight="700" fill="#0f172a">B2</text>
+  <text x="132" y="323" font-size="11" font-weight="700" fill="#0f172a">Compilers</text>
+  <text x="242" y="323" font-size="11" font-weight="700" fill="#dc2626">NULL</text>
+  <text x="348" y="323" font-size="11" font-weight="700" fill="#dc2626">NULL</text>
+
+  <text x="38" y="356" font-size="11" fill="#334155">• Inner JOIN drops B2 completely (loses zero-loan books).</text>
+  <text x="38" y="376" font-size="11" fill="#334155">• LEFT OUTER JOIN preserves B2, padding right columns with NULL.</text>
+
+  <!-- Right comparison -->
+  <rect x="466" y="200" width="390" height="196" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="482" y="224" font-size="11.5" font-weight="700" fill="#0f172a">Right vs. Wrong After GROUP BY book_id, title:</text>
+
+  <rect x="482" y="238" width="358" height="66" rx="7" fill="#fef2f2" stroke="#f87171"/>
+  <text x="494" y="258" font-size="11.8" font-weight="700" fill="#dc2626">WRONG: COUNT(*) or COUNT(book_id)</text>
+  <text x="494" y="276" font-size="10.8" fill="#334155">Counts B2's padded row (1 row in bucket, non-null key).</text>
+  <text x="494" y="294" font-size="11" font-weight="700" fill="#dc2626">→ Outputs B1 = 2, B2 = 1 (actually borrowed 0 times!)</text>
+
+  <rect x="482" y="316" width="358" height="66" rx="7" fill="#ecfdf5" stroke="#34d399"/>
+  <text x="494" y="336" font-size="11.8" font-weight="700" fill="#059669">RIGHT: COUNT(loan_date) (right-table column)</text>
+  <text x="494" y="354" font-size="10.8" fill="#334155">SQL rule: COUNT(col) skips NULL values automatically.</text>
+  <text x="494" y="372" font-size="11" font-weight="700" fill="#059669">→ Outputs B1 = 2, B2 = 0 (exact zero-count preserved)</text>
+</svg>
