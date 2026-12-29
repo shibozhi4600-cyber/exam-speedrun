@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="wf-zh-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="wf-zh-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 Z" fill="#64748b"/>
+    </marker>
+    <marker id="wf-zh-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="366" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="440" y="31" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">考试速通 · 4 步复习流程</text>
+  <text x="440" y="50" text-anchor="middle" font-size="11.5" fill="#64748b">各阶段细则按需加载省 Token，所有讲义、错题和成绩都记在同一个 Markdown 文件里</text>
+
+  <!-- 反向补丁箭头 -->
+  <path d="M 550 92 C 550 68, 334 68, 334 89" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#wf-zh-emerald)"/>
+  <rect x="356" y="61" width="172" height="18" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="442" y="74" text-anchor="middle" font-size="10.2" font-weight="600" fill="#047857">答疑发现讲义盲区，当场补全</text>
+
+  <!-- 第 1 步 -->
+  <rect x="22" y="94" width="192" height="156" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+  <rect x="34" y="106" width="56" height="20" rx="10" fill="#2563eb"/>
+  <text x="62" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">第 1 步</text>
+  <text x="34" y="146" font-size="13.5" font-weight="700" fill="#0f172a">定范围 · 查答案错</text>
+  <text x="34" y="168" font-size="11.2" fill="#334155">• 汇总考纲、真题和平时作业</text>
+  <text x="34" y="186" font-size="11.2" fill="#334155">• 标清必考 / 不考 / 待确认</text>
+  <text x="34" y="204" font-size="11.2" fill="#334155">• 标注出处，绝不瞎猜不考</text>
+  <text x="34" y="232" font-size="10.8" font-weight="600" fill="#1d4ed8">独立重算作业与教辅勘误</text>
+
+  <line x1="214" y1="172" x2="236" y2="172" stroke="#2563eb" stroke-width="2" marker-end="url(#wf-zh-arrow)"/>
+
+  <!-- 第 2 步 -->
+  <rect x="238" y="94" width="192" height="156" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+  <rect x="250" y="106" width="56" height="20" rx="10" fill="#7c3aed"/>
+  <text x="278" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">第 2 步</text>
+  <text x="250" y="146" font-size="13.5" font-weight="700" fill="#0f172a">分章写零基础讲义</text>
+  <text x="250" y="168" font-size="11.2" fill="#334155">• 核心公式 2–5 步讲清来源</text>
+  <text x="250" y="186" font-size="11.2" fill="#334155">• 易混符号与写法并排对比</text>
+  <text x="250" y="204" font-size="11.2" fill="#334155">• 本地静态 SVG，禁字符画</text>
+  <text x="250" y="232" font-size="10.8" font-weight="600" fill="#6d28d9">附章末自测，发前独立验算</text>
+
+  <line x1="430" y1="172" x2="452" y2="172" stroke="#2563eb" stroke-width="2" marker-end="url(#wf-zh-arrow)"/>
+
+  <!-- 第 3 步 -->
+  <rect x="454" y="94" width="192" height="156" rx="10" fill="#fef2f2" stroke="#e11d48" stroke-width="1.6"/>
+  <rect x="466" y="106" width="56" height="20" rx="10" fill="#e11d48"/>
+  <text x="494" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">第 3 步</text>
+  <text x="466" y="146" font-size="13.5" font-weight="700" fill="#0f172a">批改 · 详讲 · 重测</text>
+  <text x="466" y="168" font-size="11.2" fill="#334155">• 支持文字或拍照分批提交</text>
+  <text x="466" y="186" font-size="11.2" fill="#334155">• 首答和重做分开记分</text>
+  <text x="466" y="204" font-size="11.2" fill="#334155">• 错题详讲后换数字重测</text>
+  <text x="466" y="232" font-size="10.8" font-weight="600" fill="#be123c">≥80% 且错题独立通过打 [x]</text>
+
+  <line x1="646" y1="172" x2="668" y2="172" stroke="#2563eb" stroke-width="2" marker-end="url(#wf-zh-arrow)"/>
+
+  <!-- 第 4 步 -->
+  <rect x="670" y="94" width="188" height="156" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="682" y="106" width="56" height="20" rx="10" fill="#059669"/>
+  <text x="710" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">第 4 步</text>
+  <text x="682" y="146" font-size="13.5" font-weight="700" fill="#0f172a">抽查与考前模拟</text>
+  <text x="682" y="168" font-size="11.2" fill="#334155">• 隔次复习顺手抽查旧错题</text>
+  <text x="682" y="186" font-size="11.2" fill="#334155">• 首套卷：80% 核心母题</text>
+  <text x="690" y="202" font-size="11.2" fill="#334155">+ 20% 个人错题变式</text>
+  <text x="682" y="232" font-size="10.8" font-weight="600" fill="#047857">附考前 1 页纸 10 分钟速览</text>
+
+  <!-- 向下连线 -->
+  <line x1="118" y1="250" x2="118" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-zh-slate)"/>
+  <line x1="334" y1="250" x2="334" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-zh-slate)"/>
+  <line x1="550" y1="250" x2="550" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-zh-slate)"/>
+  <line x1="764" y1="250" x2="764" y2="281" stroke="#64748b" stroke-width="1.5" marker-end="url(#wf-zh-slate)"/>
+
+  <!-- 底部单文件条 -->
+  <rect x="22" y="285" width="836" height="66" rx="10" fill="#0f172a"/>
+  <text x="440" y="310" text-anchor="middle" font-size="13.2" font-weight="700" fill="#ffffff">全部进度持续保存在同一个文件：&lt;课程名&gt;考前通关手册.md + ./assets/</text>
+  <text x="440" y="334" text-anchor="middle" font-size="11.2" fill="#cbd5e1">续学位置  ·  考纲与勘误表  ·  学习路线  ·  分章讲义与 SVG 图  ·  专属错题复测本  ·  考前 1 页速览</text>
+</svg>

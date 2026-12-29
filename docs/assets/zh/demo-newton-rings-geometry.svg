@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="275" viewBox="0 0 660 275" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arrRed-zh" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1.5 L8,5 L0,8.5 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="656" height="271" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="20" y="28" font-size="14" font-weight="700" fill="#0f172a">牛顿环几何推导：用勾股定理直接推出 r² ≈ 2Re</text>
+
+  <path d="M 52 138 A 156 156 0 0 0 338 138" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <path d="M 77 178 L 313 178 A 156 156 0 0 1 77 178 Z" fill="#dbeafe" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+  <text x="122" y="196" font-size="12" font-weight="600" fill="#1e40af">平凸透镜</text>
+
+  <rect x="44" y="232" width="302" height="16" rx="2" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="334" y="244" text-anchor="end" font-size="11" fill="#334155">平板玻璃</text>
+
+  <polygon points="195,76 195,196 294,196" fill="#fef3c7" fill-opacity="0.65"/>
+
+  <line x1="195" y1="76" x2="195" y2="232" stroke="#475569" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="195" y1="76" x2="294" y2="196" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="195" y1="196" x2="294" y2="196" stroke="#0d9488" stroke-width="2.2"/>
+  <polyline points="195,186 205,186 205,196" fill="none" stroke="#475569" stroke-width="1.3"/>
+
+  <line x1="294" y1="198" x2="294" y2="230" stroke="#dc2626" stroke-width="2.6" marker-start="url(#arrRed-zh)" marker-end="url(#arrRed-zh)"/>
+
+  <circle cx="195" cy="76" r="4.5" fill="#0f172a"/>
+  <circle cx="294" cy="196" r="4.5" fill="#dc2626"/>
+  <circle cx="195" cy="232" r="4.5" fill="#0f172a"/>
+
+  <text x="195" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">O（球心）</text>
+  <text x="255" y="132" font-size="13" font-weight="700" fill="#2563eb">R（曲率半径）</text>
+  <text x="187" y="142" text-anchor="end" font-size="13" font-weight="700" fill="#475569">R − e</text>
+  <text x="245" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">r（环半径）</text>
+  <text x="303" y="218" font-size="13" font-weight="700" fill="#dc2626">e（膜厚）</text>
+  <text x="195" y="262" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">接触点 C（e = 0，中心暗斑）</text>
+
+  <rect x="372" y="48" width="268" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="386" y="72" font-size="13" font-weight="700" fill="#0f172a">三步推出牛顿环全部公式（不用死背）</text>
+
+  <text x="386" y="98" font-size="12" font-weight="600" fill="#1e293b">1. 直角三角形勾股定理：</text>
+  <text x="398" y="117" font-size="12" fill="#334155">R² = (R − e)² + r² ⇒ r² = 2Re − e²</text>
+  <text x="398" y="135" font-size="12" font-weight="700" fill="#2563eb">因 e ≪ R 略去 e² ⇒ r² ≈ 2Re</text>
+
+  <text x="386" y="162" font-size="12" font-weight="600" fill="#1e293b">2. 联立光程差 ΔL = 2ne + λ/2：</text>
+  <text x="398" y="182" font-size="12" font-weight="700" fill="#dc2626">暗环：e_k = kλ/(2n) ⇒ r_k = √(kλR/n)</text>
+  <text x="398" y="202" font-size="12" font-weight="700" fill="#0f766e">明环：e_k = (k−½)λ/(2n)</text>
+
+  <line x1="384" y1="215" x2="628" y2="215" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="386" y="235" font-size="12" font-weight="700" fill="#7c3aed">直径平方（逐差法）：D_k² = 4kλR / n</text>
+</svg>
